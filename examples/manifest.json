@@ -1,0 +1,6 @@
+{
+  "textures": [
+    {"pattern": "textures/body/basecolor.<UDIM>.png", "tiles": [1001, 1011, 1101]},
+    {"pattern": "textures/trim/roughness.<UDIM>.png", "tiles": [1001]}
+  ]
+}
